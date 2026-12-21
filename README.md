@@ -216,6 +216,11 @@
    - [约定式提交（中文版）](https://www.conventionalcommits.org/zh-hans/v1.0.0/)
    - [Angular 提交信息指南](https://github.com/angular/angular/blob/22b96b9/CONTRIBUTING.md#-commit-message-guidelines)
    - [GitHub PR 写作指南](https://docs.github.com/en/pull-requests/concepts/helping-others-review-your-changes)
+6. 如何尝试开始一次纵向 research？可以尝试从这个 guide 开始，学会使用 Google Scholar [Google Scholar: the ultimate guide](https://paperpile.com/g/google-scholar-guide/)
+   配套插件辅助判断期刊/会议的等级
+
+   - [CCF 会议评级 Chrome 插件](https://chromewebstore.google.com/detail/ccfrank/pfcajmbenomfbjnbjhgbnbdjmiklnkie)
+   - [sci 期刊评级 Chrome 插件](https://www.easyscholar.cc/)
 
 ## 写在最后
 
